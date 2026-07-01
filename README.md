@@ -1,4 +1,4 @@
-# Haze-Aware Adaptive Diffusion Dehazing Model (JRTIP Submission)
+# Haze-Aware Adaptive Diffusion Dehazing Model (TVC Submission)
 
 This repository contains the official PyTorch implementation of the inference pipeline for the paper: **"Haze-Aware Adaptive Diffusion Dehazing Model"**.
 
