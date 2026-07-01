@@ -1,0 +1,15 @@
+# Core PyTorch framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Academic image quality assessment (PSNR, SSIM, LPIPS, DISTS)
+pyiqa>=0.1.7
+
+# Processing & utility libraries
+numpy
+tqdm
+Pillow
+
+# Note: mamba-ssm is optional for local dry-runs since a fallback branch is implemented.
+# To run on CUDA GPU with true Mamba modules, please install mamba-ssm manually:
+# pip install mamba-ssm

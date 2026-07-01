@@ -1,0 +1,29 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook check
+.ipynb_checkpoints/
+
+# Local model weights and check points
+checkpoints/
+*.pt
+*.pth
+
+# Test input / output folders
+hazy_inputs/
+ground_truth_inputs/
+test_out/
+results.json
+final_metrics_500.json
